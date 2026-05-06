@@ -1,0 +1,14 @@
+node_modules/
+package-lock.json
+
+.yarn/*
+!.yarn/releases
+!.yarn/releases/**
+!.yarn/plugins
+!.yarn/plugins/**
+!.yarn/patches
+!.yarn/patches/**
+!.yarn/versions
+!.yarn/versions/**
+
+.pnp.*
